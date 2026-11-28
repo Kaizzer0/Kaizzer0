@@ -4,14 +4,14 @@ I'm a Software Engineering student at Can Tho University (CTU), Vietnam.
 
 Interested in Full-stack Development, Artificial Intelligence, Software Architecture, and Automated Testing.
 
-##Tech Stack
+## Tech Stack
 
 - **Languages:** Java, Python, C/C++, JavaScript, TypeScript, PHP, SQL.
 - **Frameworks:** Spring Boot, React, FastAPI, CodeIgniter, Jakarta EE.
 - **Databases:** MySQL, PostgreSQL, MongoDB, Redis, Neo4j, SQL Server.
 - **Tools:** Git, Docker, Maven, Playwright, PHPUnit, Selenium.
 
-##Featured Projects
+## Featured Projects
 
 - [OBE Assessment System](https://github.com/Kaizzer0/OBE-Backend) — Student scientific research on learning outcome assessment.
 - [MiniShop E-Commerce](https://github.com/Kaizzer0/MiniShop-Ecommerce) — E-commerce platform with semantic search and customer segmentation.
@@ -20,7 +20,7 @@ Interested in Full-stack Development, Artificial Intelligence, Software Architec
 - [Active Directory Analysis](https://github.com/Kaizzer0/ad-attack-path-prediction) — Graph-based cybersecurity analysis using Neo4j.
 - [GameDesk Helpdesk](https://github.com/Kaizzer0/GameDesk-Helpdesk-JavaEE) — IT support ticket management using Jakarta EE.
 
-##Interests
+## Interests
 
 - Artificial Intelligence & Machine Learning
 - Full-stack & Backend Development
